@@ -1,4 +1,4 @@
 hi how are you? 
 this is line common to both the branches.
 
-
+this is changes made in feature to make conflict
